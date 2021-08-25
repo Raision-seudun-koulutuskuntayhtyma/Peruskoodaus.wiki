@@ -37,6 +37,8 @@ if vastaus == 'ei': # Tutkitaan onko vastausmuuttujan arvo ei,
 
 kuukaudet_str = henkilotunnus[2:4] # Haetaan merkkijonosta kirjaimet 2 - 4, miinus varattu vähennyslaskulle, siksi :
 ```
+# Merkkijonot
+Merkkijonot (string) ovat todellisuudessa kirjainvektoreita (character array). Nimensä mukaisesti merkkijonossa on kirjainmerkkejä peräkkäin. Yksittäiseen kirjainmerkkiin viitataan indeksillä (index). Ensimmäinen kirjainmerkki on indeksiltään 0. Indeksin tunnisteena on hakasulut `[]`.
 
 # Suomalainen henkilötunnus
 Suomalaisen henkilötunnuksen rakenne ja historia löytyvät [Wikipediasta](https://fi.wikipedia.org/wiki/Henkil%C3%B6tunnus)
