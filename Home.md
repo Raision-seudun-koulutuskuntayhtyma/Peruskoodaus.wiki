@@ -11,6 +11,33 @@ Muuttujat voivat olla yksinkertaisia (simple) tai rakenteellisia (constructed). 
 ```python
 vuosisadat = {'+': 1800, '-': 1900, 'A': 2000} # Sanakirja (dictionary) avain-arvo-parit (key value pair)
 ```
+# Komennot (commands)
+Pythonissa voidaan käyttää erilaisia komentoja tietojen muokaamiseen. Komennot voidaan jakaa karkeasti funktioihin (function) ja metodeihin (method)
+
+## Funktiot
+Pyhtonissa on valmiita ns. sisäänrakennettuja (built in) funktioita ja käyttäjän itsensä rakentamia (user defined) funktioita.
+funktiolla on nimi ja sille voidaan antaa argumentteja (argument). Argumentit tulevat kaarisulkujen sisään ja niitä voi olla useita. Esimerkiksi:
+
+```python
+kuukaudet = int(kuukaudet_str) # funktio int muuttaa argumenttina annetun kuukaudet_str:n kokonaisluvuksi
+```
+
+## Metodi
+Metodi on olioon (object) kuuluva funktio. Pythonissa kaikki tietotyypit ovat myös olioita. Esimerkiksi merkkijonoissa on metodi `upper()`. Esimerkiksi muutetaan teksti isoihin kirjaimiin:
+
+```python
+henkilotunnus = henkilotunnus.upper() # Merkkijonomuuttujan (olio) upper-metodia kutsutaan ja tallennetaan tulos samaan muuttujaan
+```
+# Operaattorit
+Kun muuttujalle annetaan arvo, se tehdään sijoitusoperaattorin `=` avulla. Laskennassa käytetään laskuoperaattoreita (`+`, `-`, `*` jne). Samaa operaattoria voi käyttää vain yhteen tarkoitukseen. Esim. `=` on varattu sijoitusoperaattoriksi. Sitä ei voi enää käyttää vertailuoperaattorina tulkittaessa onko muuttujan arvo jotain, vaan tarvitaan toinen operaattori `==`. Esimerkiksi:
+
+```python
+if vastaus == 'ei': # Tutkitaan onko vastausmuuttujan arvo ei,
+    pass
+
+kuukaudet_str = henkilotunnus[2:4] # Haetaan merkkijonosta kirjaimet 2 - 4, miinus varattu vähennyslaskulle, siksi :
+```
+
 # Suomalainen henkilötunnus
 Suomalaisen henkilötunnuksen rakenne ja historia löytyvät [Wikipediasta](https://fi.wikipedia.org/wiki/Henkil%C3%B6tunnus)
 
