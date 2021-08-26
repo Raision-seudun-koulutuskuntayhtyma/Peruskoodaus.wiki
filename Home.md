@@ -40,6 +40,36 @@ kuukaudet_str = henkilotunnus[2:4] # Haetaan merkkijonosta kirjaimet 2 - 4, miin
 # Merkkijonot
 Merkkijonot (string) ovat todellisuudessa kirjainvektoreita (character array). Nimensä mukaisesti merkkijonossa on kirjainmerkkejä peräkkäin. Yksittäiseen kirjainmerkkiin viitataan indeksillä (index). Ensimmäinen kirjainmerkki on indeksiltään 0. Indeksin tunnisteena on hakasulut `[]`.
 
+# Modulit ja omat funktiot
+Kun ohjelmasta tulee suurempi, toiminnot kannattaa määritellä omissa moduleissa, jotta pääohjelman rivimäärä pysyy järkevänä.
+Moduli on tavallinen python-tiedosto. Sinne määritellään ohjelman tarvitsemat toiminnot funktioina:
+
+```Python
+def tarkista_hetu(hetu):
+    """Tarkistaa, että henkilötunnus on oikein muodostettu
+    käyttäen modulo 31 tarkistettta
+
+    Args:
+        hetu (string): Suomalainen henkilötunnus merkkijonona
+
+    Returns:
+        boolean: True, jos oikein, False, jos väärin
+    """
+    return oikein
+```
+Kun olet luonut funktion rungon, lisää `docstring` antamalla kolme kokolainausmerkkiä `"""`
+
+## Modulin funktion käyttäminen muualla
+Funktiota voi käyttää toisessa tiedostossa lisäämällä sen alkuun `import`-komennon. Seuraavassa esimerkissä on modulin `hetutarkistus.py` funktion `tarkista_hetu`käyttöön tarvittavat komennot.
+```python
+# Modulien ja kirjastojen lataukset
+import hetutarkistus as ht
+
+# Tarkistetaan onko hetu oikein
+oli_oikein = ht.tarkista_hetu(kysytty_hetu)
+
+```
+
 # Suomalainen henkilötunnus
 Suomalaisen henkilötunnuksen rakenne ja historia löytyvät [Wikipediasta](https://fi.wikipedia.org/wiki/Henkil%C3%B6tunnus)
 
