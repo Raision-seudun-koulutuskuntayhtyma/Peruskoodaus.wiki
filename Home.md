@@ -37,6 +37,21 @@ if vastaus == 'ei': # Tutkitaan onko vastausmuuttujan arvo ei,
 
 kuukaudet_str = henkilotunnus[2:4] # Haetaan merkkijonosta kirjaimet 2 - 4, miinus varattu vähennyslaskulle, siksi :
 ```
+
+## Kolmivaiheinen operaattori (ternary operator)
+
+Pythonissa on mahdollista käyttää yksinkertaisiin if-lausekkeisiin
+ns. kolmivaiheista operaattoria. Sen muoto on:
+```python
+A if EHTO else B
+```
+Operaattorin lopputulos on A, jos EHTO on tosi, muuten B.
+
+Esim.
+```python
+sankari_on_vahva = True if on_batman else False
+```
+
 # Merkkijonot
 Merkkijonot (string) ovat todellisuudessa kirjainvektoreita (character array). Nimensä mukaisesti merkkijonossa on kirjainmerkkejä peräkkäin. Yksittäiseen kirjainmerkkiin viitataan indeksillä (index). Ensimmäinen kirjainmerkki on indeksiltään 0. Indeksin tunnisteena on hakasulut `[]`.
 
