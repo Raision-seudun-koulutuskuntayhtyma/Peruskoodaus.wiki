@@ -85,6 +85,38 @@ oli_oikein = ht.tarkista_hetu(kysytty_hetu)
 
 ```
 
+## Dekoraattorit
+
+Dekoraattori on Pythonin ominaisuus, jonka avulla voidaan muuttaa
+funktion tai luokan perustoimintaa hieman koodilla, joka ajetaan
+dekoroidun funktion yhteydessä.
+
+Alla esimerkki, jossa tehdään dekoraattori, joka mittaa funktion käyttämän
+ajan ja tulostaa sen.
+
+```python
+import time
+
+def aika_mitattu(funktio):
+    def mittaaja(*args, **kwargs):
+        print("Aloitettan ajan mittaus")
+        t0 = time.time()
+        funktio(*args, **kwargs)
+        t1 = time.time()
+        print("Valmis")
+        print("Mitattu aika:", t1 - t0, "sekuntia")
+    return mittaaja
+
+@aika_mitattu
+def nuku_hyvin(sek):
+    print("Nukutaan", sek, "sekuntia")
+    time.sleep(sek)
+
+if __name__ == '__main__':
+    nuku_hyvin(3)
+```
+
+
 # Suomalainen henkilötunnus
 Suomalaisen henkilötunnuksen rakenne ja historia löytyvät [Wikipediasta](https://fi.wikipedia.org/wiki/Henkil%C3%B6tunnus)
 
